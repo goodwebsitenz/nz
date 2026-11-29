@@ -1,8 +1,8 @@
 
 *,*::before,*::after{box-sizing:border-box}
 :root{
-  --bg:#f4f6f9; --panel:#ffffff; --ink:#0f1b2d; --muted:#5b6a80; --accent:#0e7490;
-  --accent-ink:#ffffff; --line:#e2e8f0; --radius:16px;
+  --bg:#e2ebfb; --panel:#c8d7f4; --ink:#161719; --muted:#5a606b; --accent:#213d73;
+  --accent-ink:#ffffff; --line:#a7bbe2; --radius:16px;
   --display:'Sora','Inter',-apple-system,'Segoe UI',Arial,sans-serif; --body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   --maxw:1160px;
 }
