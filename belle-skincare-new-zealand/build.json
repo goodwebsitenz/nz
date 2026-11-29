@@ -1,0 +1,14 @@
+{
+ "slug": "belle-skincare-new-zealand",
+ "business": "Belle Skincare New Zealand",
+ "town": "Auckland",
+ "trade": "facials_skin",
+ "phone": "027 214 5513",
+ "email": "delindetana@hotmail.com",
+ "template": "facials_skin:03-minimal-honest",
+ "template_name": "Skin treatments \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

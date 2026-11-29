@@ -1,0 +1,14 @@
+{
+ "slug": "acacia-landscapes-pool-construction-ltd",
+ "business": "Acacia Landscapes & Pool Construction Ltd",
+ "town": "Tauranga",
+ "trade": "landscaper",
+ "phone": "027 499 1194",
+ "email": "acacialtd@xtra.co.nz",
+ "template": "landscapers-01",
+ "template_name": "Landscapers Template 01 \u2014 Editorial premium",
+ "style": "Editorial premium",
+ "engine": "v2",
+ "live": false,
+ "source": "library/landscapers/01-editorial-premium"
+}

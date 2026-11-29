@@ -1,0 +1,14 @@
+{
+ "slug": "auckland-brows-studio",
+ "business": "Auckland BROWS Studio",
+ "town": "Auckland",
+ "trade": "lash_brow",
+ "phone": "022 151 7755",
+ "email": "garcia_angela15@yahoo.com",
+ "template": "lash_brow:05-warm-local",
+ "template_name": "Lash & brow \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "the-hairdresser-mairangi-bay",
+ "business": "The Hairdresser Mairangi Bay",
+ "town": "Auckland",
+ "trade": "hair_salon",
+ "phone": "",
+ "email": "thehairdresser@xtra.co.nz",
+ "template": "hair_salon:02-industrial-bold",
+ "template_name": "Hair \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

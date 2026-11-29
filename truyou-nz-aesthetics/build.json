@@ -1,0 +1,14 @@
+{
+ "slug": "truyou-nz-aesthetics",
+ "business": "TruYou.nz Aesthetics",
+ "town": "Whangarei",
+ "trade": "aesthetics_injectables",
+ "phone": "0274444142",
+ "email": "truyou.nz@gmail.com",
+ "template": "aesthetics_injectables:02-industrial-bold",
+ "template_name": "Aesthetics \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

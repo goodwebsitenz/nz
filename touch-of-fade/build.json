@@ -1,0 +1,14 @@
+{
+ "slug": "touch-of-fade",
+ "business": "TOUCH of FADE",
+ "town": "Auckland",
+ "trade": "barber",
+ "phone": "",
+ "email": "redemptiongroomingfade@gmail.com",
+ "template": "barber:01-editorial-premium",
+ "template_name": "Barbering \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}
