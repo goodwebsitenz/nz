@@ -1,0 +1,14 @@
+{
+ "slug": "flair-aesthetics",
+ "business": "Flair Aesthetics",
+ "town": "Wellington",
+ "trade": "aesthetics_injectables",
+ "phone": "027 305 8331",
+ "email": "flairaesthetics@outlook.com",
+ "template": "aesthetics_injectables:02-industrial-bold",
+ "template_name": "Aesthetics \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

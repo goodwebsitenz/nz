@@ -1,0 +1,14 @@
+{
+ "slug": "courtney-jade-brows-and-beauty",
+ "business": "Courtney Jade Brows and Beauty",
+ "town": "Auckland",
+ "trade": "lash_brow",
+ "phone": "021 204 1094",
+ "email": "all_done_up@hotmail.com",
+ "template": "lash_brow:05-warm-local",
+ "template_name": "Lash & brow \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

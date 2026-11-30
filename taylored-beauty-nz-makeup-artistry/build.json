@@ -1,0 +1,14 @@
+{
+ "slug": "taylored-beauty-nz-makeup-artistry",
+ "business": "Taylored Beauty NZ -Makeup Artistry",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "",
+ "email": "tayloredbeautynz@gmail.com",
+ "template": "makeup_artist:05-warm-local",
+ "template_name": "Makeup artistry \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

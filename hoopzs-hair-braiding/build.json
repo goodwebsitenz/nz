@@ -1,0 +1,14 @@
+{
+ "slug": "hoopzs-hair-braiding",
+ "business": "Hoopzs Hair-braiding",
+ "town": "Auckland",
+ "trade": "hair_extensions",
+ "phone": "",
+ "email": "hoopzshairbraiding2022@gmail.com",
+ "template": "hair_extensions:02-industrial-bold",
+ "template_name": "Hair extensions \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

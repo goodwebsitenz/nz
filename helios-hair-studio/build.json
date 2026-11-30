@@ -1,0 +1,14 @@
+{
+ "slug": "helios-hair-studio",
+ "business": "Helios Hair Studio",
+ "town": "Auckland",
+ "trade": "hair_salon",
+ "phone": "",
+ "email": "claire.allen83@yahoo.co.nz",
+ "template": "hair_salon:04-carded-modern",
+ "template_name": "Hair \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

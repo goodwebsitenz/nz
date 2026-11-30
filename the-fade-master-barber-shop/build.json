@@ -1,0 +1,14 @@
+{
+ "slug": "the-fade-master-barber-shop",
+ "business": "The Fade Master Barber Shop",
+ "town": "Auckland",
+ "trade": "barber",
+ "phone": "0210269467",
+ "email": "thefademaster1881@gmail.com",
+ "template": "barber:01-editorial-premium",
+ "template_name": "Barbering \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "alibi-the-hair-beauty-room",
+ "business": "Alibi the hair & beauty room",
+ "town": "Nelson",
+ "trade": "waxing_beauty",
+ "phone": "",
+ "email": "alibihairandbeauty@gmail.com",
+ "template": "waxing_beauty:01-editorial-premium",
+ "template_name": "Waxing & beauty \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}
