@@ -1,0 +1,14 @@
+{
+ "slug": "jingles-hair-design-international-award-winning-salon",
+ "business": "Jingles Hair Design ( International Award Winning Salon)",
+ "town": "Hamilton",
+ "trade": "hair_salon",
+ "phone": "",
+ "email": "jingleshairdesign@xtra.co.nz",
+ "template": "hair_salon:02-industrial-bold",
+ "template_name": "Hair \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

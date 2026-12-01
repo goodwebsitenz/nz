@@ -1,0 +1,14 @@
+{
+ "slug": "in-her-glory-braiding-whare",
+ "business": "IN HER GLORY Braiding Whare",
+ "town": "Wellington",
+ "trade": "hair_extensions",
+ "phone": "020 458 8642",
+ "email": "gloryharonga@gmail.com",
+ "template": "hair_extensions:01-editorial-premium",
+ "template_name": "Hair extensions \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

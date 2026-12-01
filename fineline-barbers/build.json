@@ -1,0 +1,14 @@
+{
+ "slug": "fineline-barbers",
+ "business": "Fineline Barbers",
+ "town": "Hamilton",
+ "trade": "barber",
+ "phone": "027 824 7241",
+ "email": "finelinebarbers@outlook.com",
+ "template": "barber:01-editorial-premium",
+ "template_name": "Barbering \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

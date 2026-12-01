@@ -1,0 +1,14 @@
+{
+ "slug": "tauranga-kerb-paving-ltd",
+ "business": "Tauranga Kerb & Paving LTD",
+ "town": "Tauranga",
+ "trade": "landscaper",
+ "phone": "027 636 0064",
+ "email": "jeffmeekings@gmail.com",
+ "template": "landscapers-02",
+ "template_name": "Landscapers Template 02 \u2014 Bold industrial",
+ "style": "Bold industrial",
+ "engine": "v2",
+ "live": false,
+ "source": "library/landscapers/02-industrial-bold"
+}

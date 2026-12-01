@@ -1,0 +1,14 @@
+{
+ "slug": "epsom-spray-tan",
+ "business": "Epsom Spray Tan",
+ "town": "Auckland",
+ "trade": "spray_tan",
+ "phone": "",
+ "email": "epsomspraytan@gmail.com",
+ "template": "spray_tan:02-industrial-bold",
+ "template_name": "Spray tanning \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

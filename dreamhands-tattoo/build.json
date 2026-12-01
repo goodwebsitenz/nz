@@ -1,0 +1,14 @@
+{
+ "slug": "dreamhands-tattoo",
+ "business": "Dreamhands Tattoo",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "022 348 2880",
+ "email": "dreamhandstattoostudio@gmail.com",
+ "template": "tattoo_piercing:04-carded-modern",
+ "template_name": "Tattoo & piercing \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

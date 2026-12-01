@@ -1,0 +1,14 @@
+{
+ "slug": "jenny-lash-waxing",
+ "business": "Jenny lash & Waxing",
+ "town": "Auckland",
+ "trade": "waxing_beauty",
+ "phone": "020 484 7638",
+ "email": "crayon.beauty@gmail.com",
+ "template": "waxing_beauty:02-industrial-bold",
+ "template_name": "Waxing & beauty \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

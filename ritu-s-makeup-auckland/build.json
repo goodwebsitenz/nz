@@ -1,0 +1,14 @@
+{
+ "slug": "ritu-s-makeup-auckland",
+ "business": "Ritu's Makeup Auckland",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "022 391 0185",
+ "email": "pradhan_reetu@yahoo.com",
+ "template": "makeup_artist:03-minimal-honest",
+ "template_name": "Makeup artistry \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}
