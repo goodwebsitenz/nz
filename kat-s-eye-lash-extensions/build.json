@@ -1,0 +1,14 @@
+{
+ "slug": "kat-s-eye-lash-extensions",
+ "business": "Kat's Eye Lash Extensions",
+ "town": "Auckland",
+ "trade": "hair_extensions",
+ "phone": "",
+ "email": "katseyelashes@gmail.com",
+ "template": "hair_extensions:03-minimal-honest",
+ "template_name": "Hair extensions \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

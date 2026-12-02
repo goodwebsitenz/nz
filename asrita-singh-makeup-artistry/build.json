@@ -1,0 +1,14 @@
+{
+ "slug": "asrita-singh-makeup-artistry",
+ "business": "Asrita Singh Makeup Artistry",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "",
+ "email": "singhasrita@gmail.com",
+ "template": "makeup_artist:05-warm-local",
+ "template_name": "Makeup artistry \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}
