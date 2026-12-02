@@ -1,0 +1,14 @@
+{
+ "slug": "toni-anne-makeup-artist-hairdresser-auckland",
+ "business": "Toni-Anne. Makeup Artist & Hairdresser Auckland.",
+ "town": "Auckland",
+ "trade": "hair_salon",
+ "phone": "021 606 244",
+ "email": "makeup.wahine@gmail.com",
+ "template": "hair_salon:01-editorial-premium",
+ "template_name": "Hair \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "parnell-barbers",
+ "business": "Parnell barbers",
+ "town": "Auckland",
+ "trade": "barber",
+ "phone": "",
+ "email": "parnellbarbers@gmail.com",
+ "template": "barber:05-warm-local",
+ "template_name": "Barbering \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

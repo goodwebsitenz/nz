@@ -1,0 +1,14 @@
+{
+ "slug": "exhale-painting-contractors",
+ "business": "Exhale Painting Contractors",
+ "town": "Nelson",
+ "trade": "painter",
+ "phone": "027 222 1047",
+ "email": "exhalecontractors@gmail.com",
+ "template": "painters-03",
+ "template_name": "Painters Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/painters/03-minimal-honest"
+}
