@@ -1,0 +1,14 @@
+{
+ "slug": "the-reflexology-room",
+ "business": "The Reflexology Room",
+ "town": "Hamilton",
+ "trade": "reflexology",
+ "phone": "0210787297",
+ "email": "deeseyw@gmail.com",
+ "template": "reflexology:04-carded-modern",
+ "template_name": "Reflexology \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

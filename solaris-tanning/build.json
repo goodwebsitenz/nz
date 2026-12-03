@@ -1,0 +1,14 @@
+{
+ "slug": "solaris-tanning",
+ "business": "Solaris Tanning",
+ "town": "Auckland",
+ "trade": "spray_tan",
+ "phone": "",
+ "email": "solaristanning335@gmail.com",
+ "template": "spray_tan:01-editorial-premium",
+ "template_name": "Spray tanning \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

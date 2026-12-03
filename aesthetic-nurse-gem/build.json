@@ -1,0 +1,14 @@
+{
+ "slug": "aesthetic-nurse-gem",
+ "business": "Aesthetic Nurse Gem",
+ "town": "Tauranga",
+ "trade": "aesthetics_injectables",
+ "phone": "",
+ "email": "aestheticnursegem@gmail.com",
+ "template": "aesthetics_injectables:04-carded-modern",
+ "template_name": "Aesthetics \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

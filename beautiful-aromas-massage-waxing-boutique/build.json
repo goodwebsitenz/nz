@@ -1,0 +1,14 @@
+{
+ "slug": "beautiful-aromas-massage-waxing-boutique",
+ "business": "Beautiful Aromas Massage & Waxing Boutique",
+ "town": "Wellington",
+ "trade": "mobile_massage",
+ "phone": "027 952 5822",
+ "email": "syuan1234@hotmail.com",
+ "template": "mobile_massage:03-minimal-honest",
+ "template_name": "Mobile massage \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

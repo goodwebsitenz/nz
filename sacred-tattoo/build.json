@@ -1,0 +1,14 @@
+{
+ "slug": "sacred-tattoo",
+ "business": "Sacred Tattoo",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "sacredtattoo@gmail.com",
+ "template": "tattoo_piercing:04-carded-modern",
+ "template_name": "Tattoo & piercing \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

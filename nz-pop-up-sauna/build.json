@@ -1,0 +1,14 @@
+{
+ "slug": "nz-pop-up-sauna",
+ "business": "NZ Pop-Up Sauna",
+ "town": "Wellington",
+ "trade": "day_spa_sauna",
+ "phone": "027 764 5161",
+ "email": "hopper.enterprise@gmail.com",
+ "template": "day_spa_sauna:04-carded-modern",
+ "template_name": "Day spa & sauna \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}
