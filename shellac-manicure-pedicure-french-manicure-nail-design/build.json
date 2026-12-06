@@ -1,0 +1,14 @@
+{
+ "slug": "shellac-manicure-pedicure-french-manicure-nail-design",
+ "business": "Shellac / Manicure / Pedicure/French Manicure/Nail Design",
+ "town": "Auckland",
+ "trade": "nail_tech",
+ "phone": "0204140127",
+ "email": "kchatkina@gmail.com",
+ "template": "nail_tech:02-industrial-bold",
+ "template_name": "Nails \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

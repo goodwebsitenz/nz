@@ -1,0 +1,14 @@
+{
+ "slug": "glam-tanning-tauranga",
+ "business": "Glam Tanning - Tauranga",
+ "town": "Tauranga",
+ "trade": "spray_tan",
+ "phone": "",
+ "email": "glamtanning002@gmail.com",
+ "template": "spray_tan:04-carded-modern",
+ "template_name": "Spray tanning \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

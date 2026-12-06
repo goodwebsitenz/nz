@@ -1,0 +1,14 @@
+{
+ "slug": "roxanne-hair-makeup",
+ "business": "Roxanne Hair Makeup",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "",
+ "email": "roxhairmakeup@gmail.com",
+ "template": "makeup_artist:05-warm-local",
+ "template_name": "Makeup artistry \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "pilates-with-georgie-strong-body-zen-mind",
+ "business": "Pilates with Georgie - Strong Body, Zen Mind.",
+ "town": "Porirua",
+ "trade": "pilates_studio",
+ "phone": "021 144 1043",
+ "email": "pilates-georgie@outlook.com",
+ "template": "pilates_studio:05-warm-local",
+ "template_name": "Pilates \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

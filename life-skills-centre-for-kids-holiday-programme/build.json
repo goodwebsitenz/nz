@@ -1,0 +1,14 @@
+{
+ "slug": "life-skills-centre-for-kids-holiday-programme",
+ "business": "Life Skills Centre for Kids Holiday Programme",
+ "town": "Wellington",
+ "trade": "holiday_programme",
+ "phone": "021 117 9811",
+ "email": "lscknz@gmail.com",
+ "template": "holiday_programme:05-warm-local",
+ "template_name": "Holiday programmes \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

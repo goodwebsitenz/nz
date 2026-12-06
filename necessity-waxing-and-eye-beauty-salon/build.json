@@ -1,0 +1,14 @@
+{
+ "slug": "necessity-waxing-and-eye-beauty-salon",
+ "business": "Necessity Waxing and Eye Beauty Salon",
+ "town": "Auckland",
+ "trade": "waxing_beauty",
+ "phone": "",
+ "email": "necessity.salon@gmail.com",
+ "template": "waxing_beauty:02-industrial-bold",
+ "template_name": "Waxing & beauty \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

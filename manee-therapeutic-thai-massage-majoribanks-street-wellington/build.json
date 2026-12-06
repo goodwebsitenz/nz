@@ -1,0 +1,14 @@
+{
+ "slug": "manee-therapeutic-thai-massage-majoribanks-street-wellington",
+ "business": "Manee Therapeutic Thai Massage Majoribanks Street Wellington",
+ "town": "Wellington",
+ "trade": "massage_therapist",
+ "phone": "027 853 3855",
+ "email": "maneethaimassage2532@gmail.com",
+ "template": "massage_therapist:02-industrial-bold",
+ "template_name": "Massage therapy \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}
