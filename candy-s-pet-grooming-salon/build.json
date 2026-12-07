@@ -1,0 +1,14 @@
+{
+ "slug": "candy-s-pet-grooming-salon",
+ "business": "Candy's Pet Grooming Salon",
+ "town": "Auckland",
+ "trade": "dog_groomer",
+ "phone": "021307222",
+ "email": "candysgrooming@hotmail.com",
+ "template": "dog_groomer:03-minimal-honest",
+ "template_name": "Dog grooming \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

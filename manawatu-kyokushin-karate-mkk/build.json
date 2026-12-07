@@ -1,0 +1,14 @@
+{
+ "slug": "manawatu-kyokushin-karate-mkk",
+ "business": "Manawatu Kyokushin Karate MKK",
+ "town": "Palmerston North",
+ "trade": "martial_arts",
+ "phone": "021 130 6473",
+ "email": "pnkarate@gmail.com",
+ "template": "martial_arts:02-industrial-bold",
+ "template_name": "Martial arts \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

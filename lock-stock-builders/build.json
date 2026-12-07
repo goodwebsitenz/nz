@@ -1,0 +1,14 @@
+{
+ "slug": "lock-stock-builders",
+ "business": "Lock Stock Builders",
+ "town": "Tauranga",
+ "trade": "builder",
+ "phone": "021 986 568",
+ "email": "lockstockbuilders@gmail.com",
+ "template": "builders-02",
+ "template_name": "Builders Template 02 \u2014 Bold industrial",
+ "style": "Bold industrial",
+ "engine": "v2",
+ "live": false,
+ "source": "library/builders/02-industrial-bold"
+}

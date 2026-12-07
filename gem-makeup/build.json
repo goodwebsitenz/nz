@@ -1,0 +1,14 @@
+{
+ "slug": "gem-makeup",
+ "business": "Gem Makeup",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "",
+ "email": "gemma-mc-d@hotmail.com",
+ "template": "makeup_artist:01-editorial-premium",
+ "template_name": "Makeup artistry \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

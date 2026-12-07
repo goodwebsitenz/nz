@@ -1,0 +1,14 @@
+{
+ "slug": "mangere-bridge-spray-tan",
+ "business": "Mangere Bridge Spray Tan",
+ "town": "Auckland",
+ "trade": "spray_tan",
+ "phone": "021 770 529",
+ "email": "mangerebridgetan@gmail.com",
+ "template": "spray_tan:05-warm-local",
+ "template_name": "Spray tanning \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

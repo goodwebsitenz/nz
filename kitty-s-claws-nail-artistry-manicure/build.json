@@ -1,0 +1,14 @@
+{
+ "slug": "kitty-s-claws-nail-artistry-manicure",
+ "business": "Kitty's Claws - Nail Artistry + Manicure",
+ "town": "Auckland",
+ "trade": "nail_tech",
+ "phone": "",
+ "email": "kittysclawsnails@outlook.com",
+ "template": "nail_tech:02-industrial-bold",
+ "template_name": "Nails \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

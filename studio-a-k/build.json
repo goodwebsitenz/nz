@@ -1,0 +1,14 @@
+{
+ "slug": "studio-a-k",
+ "business": "Studio A K",
+ "town": "Auckland",
+ "trade": "lash_brow",
+ "phone": "",
+ "email": "sstudioak@gmail.com",
+ "template": "lash_brow:01-editorial-premium",
+ "template_name": "Lash & brow \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}
