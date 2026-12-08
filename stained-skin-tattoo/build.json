@@ -1,0 +1,14 @@
+{
+ "slug": "stained-skin-tattoo",
+ "business": "stained skin tattoo",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "stainedskin@xtra.co.nz",
+ "template": "tattoo_piercing:05-warm-local",
+ "template_name": "Tattoo & piercing \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

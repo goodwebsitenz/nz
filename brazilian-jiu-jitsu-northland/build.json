@@ -1,0 +1,14 @@
+{
+ "slug": "brazilian-jiu-jitsu-northland",
+ "business": "Brazilian Jiu Jitsu Northland",
+ "town": "Whangarei",
+ "trade": "martial_arts",
+ "phone": "",
+ "email": "northlandbjj@gmail.com",
+ "template": "martial_arts:05-warm-local",
+ "template_name": "Martial arts \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

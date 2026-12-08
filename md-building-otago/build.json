@@ -1,0 +1,14 @@
+{
+ "slug": "md-building-otago",
+ "business": "Md building Otago",
+ "town": "Dunedin",
+ "trade": "builder",
+ "phone": "",
+ "email": "mdbuildingotago@xtra.co.nz",
+ "template": "builders-03",
+ "template_name": "Builders Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/builders/03-minimal-honest"
+}

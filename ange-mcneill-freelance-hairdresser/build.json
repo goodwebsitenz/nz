@@ -1,0 +1,14 @@
+{
+ "slug": "ange-mcneill-freelance-hairdresser",
+ "business": "Ange Mcneill - Freelance Hairdresser",
+ "town": "Auckland",
+ "trade": "hair_salon",
+ "phone": "",
+ "email": "nz.ange@gmail.com",
+ "template": "hair_salon:01-editorial-premium",
+ "template_name": "Hair \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

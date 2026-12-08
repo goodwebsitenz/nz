@@ -1,0 +1,14 @@
+{
+ "slug": "the-good-massage-company",
+ "business": "The Good Massage Company",
+ "town": "Napier",
+ "trade": "massage_therapist",
+ "phone": "021 644 349",
+ "email": "goodmassageco@outlook.com",
+ "template": "massage_therapist:05-warm-local",
+ "template_name": "Massage therapy \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

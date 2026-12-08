@@ -1,0 +1,14 @@
+{
+ "slug": "lash-brows-beauty-nz",
+ "business": "Lash, Brows & Beauty NZ",
+ "town": "Auckland",
+ "trade": "lash_brow",
+ "phone": "",
+ "email": "carmenhuibeauty@gmail.com",
+ "template": "lash_brow:03-minimal-honest",
+ "template_name": "Lash & brow \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}
