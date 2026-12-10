@@ -1,0 +1,14 @@
+{
+ "slug": "siri-thai-massage-and-spa-viaduct-auckland",
+ "business": "Siri Thai Massage and Spa - Viaduct Auckland",
+ "town": "Auckland",
+ "trade": "day_spa_sauna",
+ "phone": "027 722 6564",
+ "email": "sirithaispa124@gmail.com",
+ "template": "day_spa_sauna:01-editorial-premium",
+ "template_name": "Day spa & sauna \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

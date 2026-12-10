@@ -1,0 +1,14 @@
+{
+ "slug": "storm-ink-tattoo-nz",
+ "business": "Storm Ink Tattoo NZ",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "storminktattoo.nz@gmail.com",
+ "template": "tattoo_piercing:01-editorial-premium",
+ "template_name": "Tattoo & piercing \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

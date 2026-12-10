@@ -1,0 +1,14 @@
+{
+ "slug": "kim-morgan-pottery",
+ "business": "Kim Morgan Pottery",
+ "town": "Palmerston North",
+ "trade": "pottery_workshop",
+ "phone": "027 603 2988",
+ "email": "kimmorganpottery@gmail.com",
+ "template": "pottery_workshop:05-warm-local",
+ "template_name": "Pottery \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

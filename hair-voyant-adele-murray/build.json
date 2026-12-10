@@ -1,0 +1,14 @@
+{
+ "slug": "hair-voyant-adele-murray",
+ "business": "Hair Voyant - Adele Murray",
+ "town": "Wellington",
+ "trade": "hair_salon",
+ "phone": "027 342 7771",
+ "email": "hairvoyant.del@gmail.com",
+ "template": "hair_salon:03-minimal-honest",
+ "template_name": "Hair \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

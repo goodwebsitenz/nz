@@ -1,0 +1,14 @@
+{
+ "slug": "karate-palmerston-north",
+ "business": "Karate Palmerston North",
+ "town": "Palmerston North",
+ "trade": "martial_arts",
+ "phone": "027 268 4827",
+ "email": "gregandjonnece@xtra.co.nz",
+ "template": "martial_arts:05-warm-local",
+ "template_name": "Martial arts \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

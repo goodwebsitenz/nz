@@ -1,0 +1,14 @@
+{
+ "slug": "lynbrooke-ave-after-school-care",
+ "business": "Lynbrooke Ave After School Care",
+ "town": "Auckland",
+ "trade": "holiday_programme",
+ "phone": "027 325 7070",
+ "email": "lynbrookeaveafterschoolcare@gmail.com",
+ "template": "holiday_programme:04-carded-modern",
+ "template_name": "Holiday programmes \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

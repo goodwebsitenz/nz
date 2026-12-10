@@ -1,0 +1,14 @@
+{
+ "slug": "mobile-tanning-solutions",
+ "business": "Mobile Tanning Solutions",
+ "town": "Nelson",
+ "trade": "spray_tan",
+ "phone": "027 862 3287",
+ "email": "mobiletanningsolutions@outlook.com",
+ "template": "spray_tan:03-minimal-honest",
+ "template_name": "Spray tanning \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}
