@@ -5,10 +5,10 @@
  "trade": "swim_school",
  "phone": "",
  "email": "swimmurihiku@gmail.com",
- "template": "swim_school:02-industrial-bold",
- "template_name": "Swim school \u2014 02-industrial-bold",
- "style": "Industrial Bold",
+ "template": "swim_school:01-editorial-premium",
+ "template_name": "Swim school \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
  "engine": "v2",
  "live": false,
- "source": "universal/02-industrial-bold"
+ "source": "universal/01-editorial-premium"
 }

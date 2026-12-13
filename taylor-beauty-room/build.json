@@ -5,10 +5,10 @@
  "trade": "waxing_beauty",
  "phone": "",
  "email": "taylorbeautyroom@gmail.com",
- "template": "waxing_beauty:01-editorial-premium",
- "template_name": "Waxing & beauty \u2014 01-editorial-premium",
- "style": "Editorial Premium",
+ "template": "waxing_beauty:04-carded-modern",
+ "template_name": "Waxing & beauty \u2014 04-carded-modern",
+ "style": "Carded Modern",
  "engine": "v2",
  "live": false,
- "source": "universal/01-editorial-premium"
+ "source": "universal/04-carded-modern"
 }

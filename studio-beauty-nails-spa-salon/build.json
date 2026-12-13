@@ -5,10 +5,10 @@
  "trade": "day_spa_sauna",
  "phone": "",
  "email": "studiobeauty9007@gmail.com",
- "template": "day_spa_sauna:01-editorial-premium",
- "template_name": "Day spa & sauna \u2014 01-editorial-premium",
- "style": "Editorial Premium",
+ "template": "day_spa_sauna:05-warm-local",
+ "template_name": "Day spa & sauna \u2014 05-warm-local",
+ "style": "Warm Local",
  "engine": "v2",
  "live": false,
- "source": "universal/01-editorial-premium"
+ "source": "universal/05-warm-local"
 }

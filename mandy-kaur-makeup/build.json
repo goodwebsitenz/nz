@@ -5,10 +5,10 @@
  "trade": "makeup_artist",
  "phone": "",
  "email": "teammandykaurmakeup@gmail.com",
- "template": "makeup_artist:02-industrial-bold",
- "template_name": "Makeup artistry \u2014 02-industrial-bold",
- "style": "Industrial Bold",
+ "template": "makeup_artist:01-editorial-premium",
+ "template_name": "Makeup artistry \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
  "engine": "v2",
  "live": false,
- "source": "universal/02-industrial-bold"
+ "source": "universal/01-editorial-premium"
 }

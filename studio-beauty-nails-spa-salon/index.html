@@ -10,9 +10,9 @@
 <meta property="og:description" content="Studio-Beauty Nails Spa Salon — Day spa &amp; sauna in Wellington. Preview built by Good Website Co; photos are illustrative stock.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 </head>
 <body>
+
 <div class="demo-banner">Demo preview built by Good Website Co — not a live site yet. Photos are illustrative stock.</div>
 
 <header class="site">
@@ -22,25 +22,32 @@
       <ul>
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#work">Our work</a></li>
+        <li><a href="#work">Gallery</a></li>
         <li><a href="#process">How it works</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
     <div class="cta">
-      <a class="btn" href="#contact">Get a quote</a>
+      <a class="btn" href="#contact">Book a spa session</a>
     </div>
   </div>
 </header>
 
 <main id="top">
+
 <section class="hero">
-  <img src="img/1.jpg" alt="Illustrative stock photo of spa and sauna work" fetchpriority="high">
-  <div class="wrap inner">
-    <p class="eyebrow">Day spa & sauna · Wellington</p>
+  <div class="wrap hero-inner">
+    <p class="pill">Day spa & sauna · Wellington</p>
     <h1>A few hours that feel like a proper break.</h1>
-    <p>Sauna, steam and massage under one roof, with somewhere quiet to sit afterwards instead of being hurried out.</p>
-    <p><a class="btn" href="#contact">Get a quote</a></p>
+    <p class="lede">Sauna, steam and massage under one roof, with somewhere quiet to sit afterwards instead of being hurried out.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#contact">Book a spa session</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="photo-band">
+      <img src="img/1.jpg" alt="Illustrative stock photo of spa and sauna" fetchpriority="high">
+    </div>
   </div>
 </section>
 
@@ -48,43 +55,50 @@
   <div class="wrap reveal">
     <p class="eyebrow">What we do</p>
     <h2>What is on offer</h2>
-    <div class="services-grid"><article class="service"><span class="num"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><div><h3>Sauna sessions</h3><p>Booked by the hour, with water within reach the whole time.</p></div></article><article class="service"><span class="num"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 10l6.1-.9z"/></svg></span><div><h3>Steam room</h3><p>Wetter heat, which some people find easier on the airways.</p></div></article><article class="service"><span class="num"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16.5" rx="2"/><line x1="16" y1="2.5" x2="16" y2="7"/><line x1="8" y1="2.5" x2="8" y2="7"/><line x1="3" y1="10.5" x2="21" y2="10.5"/><polyline points="8.8 15.5 11 17.7 15.5 13.2"/></svg></span><div><h3>Massage</h3><p>Relaxation or deep tissue, added to a spa visit.</p></div></article><article class="service"><span class="num"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.8 12S5.6 4.8 12 4.8 22.2 12 22.2 12 18.4 19.2 12 19.2 1.8 12 1.8 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3>Spa packages</h3><p>Sauna, massage and a light lunch paced over an afternoon.</p></div></article><article class="service"><span class="num"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><polyline points="14 2.5 14 8 19.5 8"/><line x1="8.8" y1="13" x2="15.2" y2="13"/><line x1="8.8" y1="17" x2="13" y2="17"/></svg></span><div><h3>Private group bookings</h3><p>The space to yourselves for a birthday or small team.</p></div></article><article class="service"><span class="num"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 12V5.6a1.6 1.6 0 0 1 3.2 0V11"/><path d="M11.7 10.6V4.9a1.6 1.6 0 0 1 3.2 0v5.7"/><path d="M14.9 10.9V6.6a1.6 1.6 0 0 1 3.2 0V14a7 7 0 0 1-7 7h-.7a6 6 0 0 1-5.2-3l-2-3.4a1.7 1.7 0 0 1 2.9-1.7l1.6 2.4"/></svg></span><div><h3>Contrast bathing</h3><p>Alternating heat and cold, with the timing explained first.</p></div></article></div>
+    <div class="services-grid"><article class="service"><div class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div><h3>Sauna sessions</h3><p>Booked by the hour, with water within reach the whole time.</p></article><article class="service"><div class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 10l6.1-.9z"/></svg></div><h3>Steam room</h3><p>Wetter heat, which some people find easier on the airways.</p></article><article class="service"><div class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16.5" rx="2"/><line x1="16" y1="2.5" x2="16" y2="7"/><line x1="8" y1="2.5" x2="8" y2="7"/><line x1="3" y1="10.5" x2="21" y2="10.5"/><polyline points="8.8 15.5 11 17.7 15.5 13.2"/></svg></div><h3>Massage</h3><p>Relaxation or deep tissue, added to a spa visit.</p></article><article class="service"><div class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.8 12S5.6 4.8 12 4.8 22.2 12 22.2 12 18.4 19.2 12 19.2 1.8 12 1.8 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Spa packages</h3><p>Sauna, massage and a light lunch paced over an afternoon.</p></article><article class="service"><div class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><polyline points="14 2.5 14 8 19.5 8"/><line x1="8.8" y1="13" x2="15.2" y2="13"/><line x1="8.8" y1="17" x2="13" y2="17"/></svg></div><h3>Private group bookings</h3><p>The space to yourselves for a birthday or small team.</p></article><article class="service"><div class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 12V5.6a1.6 1.6 0 0 1 3.2 0V11"/><path d="M11.7 10.6V4.9a1.6 1.6 0 0 1 3.2 0v5.7"/><path d="M14.9 10.9V6.6a1.6 1.6 0 0 1 3.2 0V14a7 7 0 0 1-7 7h-.7a6 6 0 0 1-5.2-3l-2-3.4a1.7 1.7 0 0 1 2.9-1.7l1.6 2.4"/></svg></div><h3>Contrast bathing</h3><p>Alternating heat and cold, with the timing explained first.</p></article></div>
     <p class="note">Typical services for this trade — a live build lists only what the business actually offers.</p>
   </div>
 </section>
+
 <section id="about">
   <div class="wrap reveal">
     <div class="about-block">
-      <div><p class="eyebrow">About</p><h2>Built for a slow half day</h2>
-        <p>Heat does its work when nobody is watching the clock, so bookings are spaced with time either side: a place to sit, water close by and a cool room to come back to. Staff check in without hovering, and the rooms are cleaned between bookings.</p></div>
       <img src="img/2.jpg" alt="Illustrative stock photo of spa and sauna at work" loading="lazy">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Built for a slow half day</h2>
+        <p>Heat does its work when nobody is watching the clock, so bookings are spaced with time either side: a place to sit, water close by and a cool room to come back to. Staff check in without hovering, and the rooms are cleaned between bookings.</p>
+      </div>
     </div>
   </div>
 </section>
+
 <section id="why">
   <div class="wrap reveal">
     <p class="eyebrow">Why choose us</p>
     <h2>Why it feels unhurried</h2>
     <div class="why-list"><article class="why"><h3>Booked sessions</h3><p>Your slot is yours, not a queue for the sauna door.</p></article><article class="why"><h3>Time either side</h3><p>Room to cool down before you have to be anywhere.</p></article><article class="why"><h3>Quiet room</h3><p>Somewhere to sit afterwards while you come back to yourself.</p></article><article class="why"><h3>Heat explained</h3><p>How long, how hot and when to get out, said up front.</p></article></div>
-    
     <p class="note">No invented credentials — real licensing, guarantees and years trading go here on the live build.</p>
   </div>
 </section>
+
 <section id="work">
   <div class="wrap reveal">
-    <p class="eyebrow">Our work</p>
+    <p class="eyebrow">Gallery</p>
     <h2>Inside the spa</h2>
     <p class="muted">Illustrative stock images — not this business's jobs. The live build swaps in the owner's own photos.</p>
     <div class="gallery"><figure><img src="img/1.jpg" alt="Illustrative stock photo of spa and sauna" loading="lazy"><figcaption>Illustrative example — sauna</figcaption></figure><figure><img src="img/2.jpg" alt="Illustrative stock photo of spa and sauna" loading="lazy"><figcaption>Illustrative example — steam room</figcaption></figure><figure><img src="img/3.jpg" alt="Illustrative stock photo of spa and sauna" loading="lazy"><figcaption>Illustrative example — quiet room</figcaption></figure></div>
   </div>
 </section>
+
 <section id="process">
   <div class="wrap reveal">
     <p class="eyebrow">How it works</p>
-    <h2>From first call to finished job</h2>
+    <h2>How a visit runs</h2>
     <div class="steps"><article class="step"><b><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 16.9v2.6a2 2 0 0 1-2.2 2 19.4 19.4 0 0 1-8.5-3 19.1 19.1 0 0 1-5.9-5.9 19.4 19.4 0 0 1-3-8.6A2 2 0 0 1 3.9 1.8h2.6a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.6 9.5a15.7 15.7 0 0 0 5.9 5.9l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></b><h3>Book</h3><p>Choose a session or a package, then pick a time.</p></article><article class="step"><b><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.8 12S5.6 4.8 12 4.8 22.2 12 22.2 12 18.4 19.2 12 19.2 1.8 12 1.8 12z"/><circle cx="12" cy="12" r="3"/></svg></b><h3>Arrive</h3><p>Change, shower, and get the run of the place explained.</p></article><article class="step"><b><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><polyline points="14 2.5 14 8 19.5 8"/><line x1="8.8" y1="13" x2="15.2" y2="13"/><line x1="8.8" y1="17" x2="13" y2="17"/></svg></b><h3>Soak & steam</h3><p>Time in the heat, with cool-downs and water in between.</p></article><article class="step"><b><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16.5" rx="2"/><line x1="16" y1="2.5" x2="16" y2="7"/><line x1="8" y1="2.5" x2="8" y2="7"/><line x1="3" y1="10.5" x2="21" y2="10.5"/><polyline points="8.8 15.5 11 17.7 15.5 13.2"/></svg></b><h3>Cool down</h3><p>Sit in the quiet room for as long as you need.</p></article></div>
   </div>
 </section>
+
 <section id="faq">
   <div class="wrap reveal">
     <p class="eyebrow">FAQ</p>
@@ -92,6 +106,7 @@
     <details class="faq-item"><summary>How long should I stay in the sauna?</summary><p class="muted">Ten to fifteen minutes at a time is the usual advice, with a cool-down between rounds.</p></details><details class="faq-item"><summary>What should I bring?</summary><p class="muted">A swimsuit, a water bottle and something to wear between rooms.</p></details><details class="faq-item"><summary>Is it safe during pregnancy?</summary><p class="muted">Check with your midwife first — heat is normally kept short or skipped.</p></details><details class="faq-item"><summary>Can I book the whole space?</summary><p class="muted">Yes, private bookings are taken for groups, usually with a minimum number.</p></details>
   </div>
 </section>
+
 <section id="tool" class="tool-section"><div class="wrap"><style>
 .gwt{background:var(--panel,#f6f7f8);border:1px solid var(--line,#e6e8eb);
   border-radius:16px;padding:22px;margin:22px 0}
@@ -190,11 +205,12 @@ GWT.init('gwtstudiobeautynailss0');
       <div class="contact-card">
         <p><strong>Email</strong><br><a href="mailto:studiobeauty9007@gmail.com">studiobeauty9007@gmail.com</a></p>
         <p><strong>Service area</strong><br><span class="muted">Wellington and surrounding areas</span></p>
-        <a class="btn" href="mailto:studiobeauty9007@gmail.com?subject=Day%%20spa%%20sauna">Request a quote</a>
+        <a class="btn" href="mailto:studiobeauty9007@gmail.com?subject=Day%%20spa%%20sauna">Book a spa session</a>
       </div>
     </div>
   </div>
 </section>
+
 <footer class="site">
   <div class="wrap cols">
     <div><strong>Studio-Beauty Nails Spa Salon</strong>
