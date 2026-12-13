@@ -1,0 +1,14 @@
+{
+ "slug": "monica-krey-ceramics",
+ "business": "Monica Krey Ceramics",
+ "town": "Whangarei",
+ "trade": "pottery_workshop",
+ "phone": "021 234 6499",
+ "email": "monicakreynz@gmail.com",
+ "template": "pottery_workshop:04-carded-modern",
+ "template_name": "Pottery \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

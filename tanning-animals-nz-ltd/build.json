@@ -1,0 +1,14 @@
+{
+ "slug": "tanning-animals-nz-ltd",
+ "business": "Tanning Animals NZ Ltd",
+ "town": "Rotorua",
+ "trade": "spray_tan",
+ "phone": "",
+ "email": "tanninganimalsnz@gmail.com",
+ "template": "spray_tan:04-carded-modern",
+ "template_name": "Spray tanning \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

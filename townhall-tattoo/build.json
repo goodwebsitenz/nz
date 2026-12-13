@@ -1,0 +1,14 @@
+{
+ "slug": "townhall-tattoo",
+ "business": "Townhall Tattoo",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "021 981 861",
+ "email": "townhallart@gmail.com",
+ "template": "tattoo_piercing:02-industrial-bold",
+ "template_name": "Tattoo & piercing \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

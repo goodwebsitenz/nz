@@ -1,0 +1,14 @@
+{
+ "slug": "zane-begovich-plumbing-limited",
+ "business": "Zane Begovich Plumbing Limited",
+ "town": "Hamilton",
+ "trade": "plumber",
+ "phone": "027 246 9211",
+ "email": "zanebegovich@gmail.com",
+ "template": "plumbers-03",
+ "template_name": "Plumbers Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/plumbers/03-minimal-honest"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "taylor-beauty-room",
+ "business": "Taylor Beauty Room",
+ "town": "Auckland",
+ "trade": "waxing_beauty",
+ "phone": "",
+ "email": "taylorbeautyroom@gmail.com",
+ "template": "waxing_beauty:01-editorial-premium",
+ "template_name": "Waxing & beauty \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

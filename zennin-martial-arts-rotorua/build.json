@@ -1,0 +1,14 @@
+{
+ "slug": "zennin-martial-arts-rotorua",
+ "business": "Zennin Martial Arts Rotorua",
+ "town": "Rotorua",
+ "trade": "martial_arts",
+ "phone": "021 227 6644",
+ "email": "zenninrotoruaseniors@gmail.com",
+ "template": "martial_arts:04-carded-modern",
+ "template_name": "Martial arts \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "tuina-traditional-chinese-massage-and-acupuncture",
+ "business": "Tuina Traditional Chinese Massage and Acupuncture",
+ "town": "Wellington",
+ "trade": "massage_therapist",
+ "phone": "",
+ "email": "zohar_sh1@yahoo.com",
+ "template": "massage_therapist:05-warm-local",
+ "template_name": "Massage therapy \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

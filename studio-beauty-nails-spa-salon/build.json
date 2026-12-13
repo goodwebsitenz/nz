@@ -1,0 +1,14 @@
+{
+ "slug": "studio-beauty-nails-spa-salon",
+ "business": "Studio-Beauty Nails Spa Salon",
+ "town": "Wellington",
+ "trade": "day_spa_sauna",
+ "phone": "",
+ "email": "studiobeauty9007@gmail.com",
+ "template": "day_spa_sauna:01-editorial-premium",
+ "template_name": "Day spa & sauna \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}
