@@ -1,0 +1,14 @@
+{
+ "slug": "s-ng-lash-and-beauty",
+ "business": "S\u014dng Lash and Beauty",
+ "town": "Auckland",
+ "trade": "lash_brow",
+ "phone": "",
+ "email": "songlash.beauty@gmail.com",
+ "template": "lash_brow:04-carded-modern",
+ "template_name": "Lash & brow \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "debbie-sumner-yoga",
+ "business": "Debbie Sumner Yoga",
+ "town": "Nelson",
+ "trade": "yoga_studio",
+ "phone": "027 689 0558",
+ "email": "dbsumner@xtra.co.nz",
+ "template": "yoga_studio:02-industrial-bold",
+ "template_name": "Yoga \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

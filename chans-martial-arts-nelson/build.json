@@ -1,0 +1,14 @@
+{
+ "slug": "chans-martial-arts-nelson",
+ "business": "Chans Martial Arts Nelson",
+ "town": "Nelson",
+ "trade": "martial_arts",
+ "phone": "027 331 2211",
+ "email": "chansnelson@gmail.com",
+ "template": "martial_arts:03-minimal-honest",
+ "template_name": "Martial arts \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

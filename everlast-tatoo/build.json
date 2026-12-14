@@ -1,0 +1,14 @@
+{
+ "slug": "everlast-tatoo",
+ "business": "Everlast Tatoo",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "everlast01@gmail.com",
+ "template": "tattoo_piercing:02-industrial-bold",
+ "template_name": "Tattoo & piercing \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

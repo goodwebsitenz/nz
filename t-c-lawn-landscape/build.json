@@ -1,0 +1,14 @@
+{
+ "slug": "t-c-lawn-landscape",
+ "business": "T & C Lawn & Landscape",
+ "town": "Hamilton",
+ "trade": "landscaper",
+ "phone": "022 671 0261",
+ "email": "tandcmowingservice@gmail.com",
+ "template": "landscapers-03",
+ "template_name": "Landscapers Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/landscapers/03-minimal-honest"
+}

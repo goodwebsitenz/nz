@@ -1,0 +1,14 @@
+{
+ "slug": "grin-bare-spray-tanning",
+ "business": "Grin & Bare Spray Tanning",
+ "town": "Auckland",
+ "trade": "spray_tan",
+ "phone": "",
+ "email": "fimo@xtra.co.nz",
+ "template": "spray_tan:03-minimal-honest",
+ "template_name": "Spray tanning \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}
