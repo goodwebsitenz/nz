@@ -1,0 +1,14 @@
+{
+ "slug": "prestige-painters-wellington",
+ "business": "Prestige Painters Wellington",
+ "town": "Wellington",
+ "trade": "painter",
+ "phone": "027 857 3100",
+ "email": "prestigewgtn@gmail.com",
+ "template": "painters-01",
+ "template_name": "Painters Template 01 \u2014 Editorial premium",
+ "style": "Editorial premium",
+ "engine": "v2",
+ "live": false,
+ "source": "library/painters/01-editorial-premium"
+}

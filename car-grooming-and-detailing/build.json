@@ -1,0 +1,14 @@
+{
+ "slug": "car-grooming-and-detailing",
+ "business": "Car Grooming and Detailing",
+ "town": "Hastings",
+ "trade": "car_detailing",
+ "phone": "022 406 4205",
+ "email": "car_grooming_and_detailing@outlook.com",
+ "template": "car_detailing:03-minimal-honest",
+ "template_name": "Car detailing \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

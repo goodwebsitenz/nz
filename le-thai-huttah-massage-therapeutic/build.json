@@ -1,0 +1,14 @@
+{
+ "slug": "le-thai-huttah-massage-therapeutic",
+ "business": "Le Thai Huttah Massage Therapeutic",
+ "town": "Whangarei",
+ "trade": "massage_therapist",
+ "phone": "022 027 8957",
+ "email": "neo.nisharee@gmail.com",
+ "template": "massage_therapist:02-industrial-bold",
+ "template_name": "Massage therapy \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

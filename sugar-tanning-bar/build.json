@@ -1,0 +1,14 @@
+{
+ "slug": "sugar-tanning-bar",
+ "business": "Sugar Tanning Bar",
+ "town": "Auckland",
+ "trade": "spray_tan",
+ "phone": "021 758 746",
+ "email": "sugartanningbar@gmail.com",
+ "template": "spray_tan:03-minimal-honest",
+ "template_name": "Spray tanning \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

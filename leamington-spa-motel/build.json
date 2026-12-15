@@ -1,0 +1,14 @@
+{
+ "slug": "leamington-spa-motel",
+ "business": "Leamington Spa Motel",
+ "town": "Hamilton",
+ "trade": "day_spa_sauna",
+ "phone": "",
+ "email": "leamingtonmotel@gmail.com",
+ "template": "day_spa_sauna:01-editorial-premium",
+ "template_name": "Day spa & sauna \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

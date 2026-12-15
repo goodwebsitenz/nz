@@ -1,0 +1,14 @@
+{
+ "slug": "serenity-beauty-room-a-beauty-clinic-within-the-chocolate-af",
+ "business": "Serenity Beauty Room - a beauty clinic within the Chocolate Af'Hair",
+ "town": "Auckland",
+ "trade": "waxing_beauty",
+ "phone": "021 121 8146",
+ "email": "anjali_beautyafhair@hotmail.com",
+ "template": "waxing_beauty:01-editorial-premium",
+ "template_name": "Waxing & beauty \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}
