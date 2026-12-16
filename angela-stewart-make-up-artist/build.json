@@ -1,0 +1,14 @@
+{
+ "slug": "angela-stewart-make-up-artist",
+ "business": "Angela Stewart Make up Artist",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "021 802 671",
+ "email": "angela.s.stewart@hotmail.com",
+ "template": "makeup_artist:04-carded-modern",
+ "template_name": "Makeup artistry \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

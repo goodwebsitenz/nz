@@ -1,0 +1,14 @@
+{
+ "slug": "sandra-linney-therapeutic-massage-bodywork",
+ "business": "Sandra Linney - Therapeutic Massage & Bodywork",
+ "town": "Wellington",
+ "trade": "massage_therapist",
+ "phone": "027 201 3947",
+ "email": "linneysandra@gmail.com",
+ "template": "massage_therapist:04-carded-modern",
+ "template_name": "Massage therapy \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

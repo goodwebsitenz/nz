@@ -1,0 +1,14 @@
+{
+ "slug": "hawkmoth-tattoo-auckland",
+ "business": "Hawkmoth Tattoo Auckland",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "021 139 8249",
+ "email": "locoinkauckland@gmail.com",
+ "template": "tattoo_piercing:05-warm-local",
+ "template_name": "Tattoo & piercing \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

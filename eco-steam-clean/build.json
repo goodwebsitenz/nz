@@ -1,0 +1,14 @@
+{
+ "slug": "eco-steam-clean",
+ "business": "Eco Steam Clean",
+ "town": "Nelson",
+ "trade": "carpet_cleaner",
+ "phone": "022 076 7477",
+ "email": "ecosteam.nelson@gmail.com",
+ "template": "carpet_cleaner:04-carded-modern",
+ "template_name": "Carpet cleaning \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "jkm-building-ltd",
+ "business": "JKM Building LTD",
+ "town": "Tauranga",
+ "trade": "builder",
+ "phone": "022 182 3203",
+ "email": "jkmanukau@gmail.com",
+ "template": "builders-01",
+ "template_name": "Builders Template 01 \u2014 Editorial premium",
+ "style": "Editorial premium",
+ "engine": "v2",
+ "live": false,
+ "source": "library/builders/01-editorial-premium"
+}

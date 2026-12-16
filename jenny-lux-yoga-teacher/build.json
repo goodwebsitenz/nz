@@ -1,0 +1,14 @@
+{
+ "slug": "jenny-lux-yoga-teacher",
+ "business": "Jenny Lux Yoga Teacher",
+ "town": "Rotorua",
+ "trade": "yoga_studio",
+ "phone": "021 246 9526",
+ "email": "jenny.k.lux@gmail.com",
+ "template": "yoga_studio:03-minimal-honest",
+ "template_name": "Yoga \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

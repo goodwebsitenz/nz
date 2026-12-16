@@ -1,0 +1,14 @@
+{
+ "slug": "renew-beauty-room",
+ "business": "Renew Beauty Room",
+ "town": "Auckland",
+ "trade": "waxing_beauty",
+ "phone": "",
+ "email": "julie_ann21@hotmail.com",
+ "template": "waxing_beauty:02-industrial-bold",
+ "template_name": "Waxing & beauty \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}
