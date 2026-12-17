@@ -1,0 +1,14 @@
+{
+ "slug": "tu-tahi-civil-and-drainage",
+ "business": "Tu Tahi civil and drainage",
+ "town": "Tauranga",
+ "trade": "drainlayer",
+ "phone": "027 250 6706",
+ "email": "tutahicivildrainage@gmail.com",
+ "template": "drainlayer:01-editorial-premium",
+ "template_name": "Drainlaying \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

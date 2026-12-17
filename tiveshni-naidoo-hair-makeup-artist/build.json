@@ -1,0 +1,14 @@
+{
+ "slug": "tiveshni-naidoo-hair-makeup-artist",
+ "business": "Tiveshni Naidoo Hair & Makeup Artist",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "",
+ "email": "info.tiveshni@gmail.com",
+ "template": "makeup_artist:01-editorial-premium",
+ "template_name": "Makeup artistry \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

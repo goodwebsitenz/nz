@@ -1,0 +1,14 @@
+{
+ "slug": "ravens-ink-tattoo-studio",
+ "business": "Ravens Ink Tattoo Studio",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "ravensink.studio@gmail.com",
+ "template": "tattoo_piercing:01-editorial-premium",
+ "template_name": "Tattoo & piercing \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

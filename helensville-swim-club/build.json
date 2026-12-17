@@ -1,0 +1,14 @@
+{
+ "slug": "helensville-swim-club",
+ "business": "Helensville Swim Club",
+ "town": "Auckland",
+ "trade": "swim_school",
+ "phone": "022 568 4153",
+ "email": "helensvilleswimclub@gmail.com",
+ "template": "swim_school:02-industrial-bold",
+ "template_name": "Swim school \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

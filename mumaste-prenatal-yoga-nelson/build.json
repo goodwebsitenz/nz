@@ -1,0 +1,14 @@
+{
+ "slug": "mumaste-prenatal-yoga-nelson",
+ "business": "Mumaste Prenatal Yoga Nelson",
+ "town": "Nelson",
+ "trade": "yoga_studio",
+ "phone": "027 863 4936",
+ "email": "jennyward76@hotmail.com",
+ "template": "yoga_studio:04-carded-modern",
+ "template_name": "Yoga \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

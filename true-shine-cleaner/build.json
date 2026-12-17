@@ -1,0 +1,14 @@
+{
+ "slug": "true-shine-cleaner",
+ "business": "True Shine Cleaner",
+ "town": "New Plymouth",
+ "trade": "cleaner",
+ "phone": "",
+ "email": "trueshinecleaner@gmail.com",
+ "template": "cleaner:01-editorial-premium",
+ "template_name": "Home cleaning \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

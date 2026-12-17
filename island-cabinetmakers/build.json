@@ -1,0 +1,14 @@
+{
+ "slug": "island-cabinetmakers",
+ "business": "Island Cabinetmakers",
+ "town": "Auckland",
+ "trade": "cabinetmaker",
+ "phone": "027 271 9822",
+ "email": "kitchenswaiheke@gmail.com",
+ "template": "cabinetmaker:01-editorial-premium",
+ "template_name": "Cabinetmaking \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

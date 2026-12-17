@@ -1,0 +1,14 @@
+{
+ "slug": "thai-nature-massage-and-day-spa",
+ "business": "Thai Nature Massage and Day spa",
+ "town": "Rotorua",
+ "trade": "day_spa_sauna",
+ "phone": "",
+ "email": "thaispa.rotorua@gmail.com",
+ "template": "day_spa_sauna:05-warm-local",
+ "template_name": "Day spa & sauna \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}
