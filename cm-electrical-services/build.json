@@ -1,0 +1,14 @@
+{
+ "slug": "cm-electrical-services",
+ "business": "CM Electrical Services",
+ "town": "Auckland",
+ "trade": "electrician",
+ "phone": "021-128-5612",
+ "email": "chrismooreelectrical@gmail.com",
+ "template": "electricians-03",
+ "template_name": "Electricians Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/electricians/03-minimal-honest"
+}

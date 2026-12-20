@@ -1,0 +1,14 @@
+{
+ "slug": "h-v-g-fencing",
+ "business": "H.V.G Fencing",
+ "town": "Wellington",
+ "trade": "fencing",
+ "phone": "027 590 2855",
+ "email": "hvgfencing@gmail.com",
+ "template": "fencing:03-minimal-honest",
+ "template_name": "Fencing \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

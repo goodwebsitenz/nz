@@ -1,0 +1,14 @@
+{
+ "slug": "aqueduct-plumbing-and-drainage-limited",
+ "business": "Aqueduct Plumbing and Drainage limited",
+ "town": "Wellington",
+ "trade": "drainlayer",
+ "phone": "022 438 5212",
+ "email": "aqueductnz@gmail.com",
+ "template": "drainlayer:05-warm-local",
+ "template_name": "Drainlaying \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}

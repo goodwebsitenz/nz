@@ -1,0 +1,14 @@
+{
+ "slug": "spence-builders",
+ "business": "Spence builders",
+ "town": "Wellington",
+ "trade": "builder",
+ "phone": "022 694 9068",
+ "email": "spence.builder@gmail.com",
+ "template": "builders-01",
+ "template_name": "Builders Template 01 \u2014 Editorial premium",
+ "style": "Editorial premium",
+ "engine": "v2",
+ "live": false,
+ "source": "library/builders/01-editorial-premium"
+}

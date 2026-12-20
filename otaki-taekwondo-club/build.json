@@ -1,0 +1,14 @@
+{
+ "slug": "otaki-taekwondo-club",
+ "business": "Otaki Taekwondo Club",
+ "town": "Palmerston North",
+ "trade": "martial_arts",
+ "phone": "027 530 0443",
+ "email": "otakitaekwondo@gmail.com",
+ "template": "martial_arts:03-minimal-honest",
+ "template_name": "Martial arts \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "sankhara-yoga-healing-and-creativity",
+ "business": "Sankhara yoga, healing, and creativity",
+ "town": "Palmerston North",
+ "trade": "yoga_studio",
+ "phone": "027 320 5785",
+ "email": "daniel.jadephoenix@gmail.com",
+ "template": "yoga_studio:05-warm-local",
+ "template_name": "Yoga \u2014 05-warm-local",
+ "style": "Warm Local",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/05-warm-local"
+}
