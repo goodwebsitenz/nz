@@ -1,0 +1,14 @@
+{
+ "slug": "st-ray-tattoos-body-piercing",
+ "business": "St. Ray Tattoos & Body Piercing",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "straytattooandpiercing@gmail.com",
+ "template": "tattoo_piercing:03-minimal-honest",
+ "template_name": "Tattoo & piercing \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}

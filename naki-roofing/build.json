@@ -1,0 +1,14 @@
+{
+ "slug": "naki-roofing",
+ "business": "Naki Roofing",
+ "town": "New Plymouth",
+ "trade": "roofer",
+ "phone": "022 415 9582",
+ "email": "nakiroofing@gmail.com",
+ "template": "roofers-02",
+ "template_name": "Roofers Template 02 \u2014 Bold industrial",
+ "style": "Bold industrial",
+ "engine": "v2",
+ "live": false,
+ "source": "library/roofers/02-industrial-bold"
+}

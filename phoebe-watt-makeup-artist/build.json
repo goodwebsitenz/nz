@@ -1,0 +1,14 @@
+{
+ "slug": "phoebe-watt-makeup-artist",
+ "business": "Phoebe Watt Makeup Artist",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "",
+ "email": "phoeberose83@gmail.com",
+ "template": "makeup_artist:02-industrial-bold",
+ "template_name": "Makeup artistry \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

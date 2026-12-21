@@ -1,0 +1,14 @@
+{
+ "slug": "design-to-build-landscapes",
+ "business": "Design to Build Landscapes",
+ "town": "Auckland",
+ "trade": "landscaper",
+ "phone": "020 499 8809",
+ "email": "designtobuildlandscapes@gmail.com",
+ "template": "landscapers-03",
+ "template_name": "Landscapers Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/landscapers/03-minimal-honest"
+}

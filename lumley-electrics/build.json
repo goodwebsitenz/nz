@@ -1,0 +1,14 @@
+{
+ "slug": "lumley-electrics",
+ "business": "Lumley Electrics",
+ "town": "Auckland",
+ "trade": "electrician",
+ "phone": "021 345 867",
+ "email": "lumleyoliver@gmail.com",
+ "template": "electricians-01",
+ "template_name": "Electricians Template 01 \u2014 Editorial premium",
+ "style": "Editorial premium",
+ "engine": "v2",
+ "live": false,
+ "source": "library/electricians/01-editorial-premium"
+}

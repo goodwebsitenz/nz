@@ -1,0 +1,14 @@
+{
+ "slug": "steve-mclean-builders-ltd",
+ "business": "Steve McLean Builders Ltd",
+ "town": "Hamilton",
+ "trade": "builder",
+ "phone": "021 949 641",
+ "email": "steve.mclean59@hotmail.com",
+ "template": "builders-03",
+ "template_name": "Builders Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/builders/03-minimal-honest"
+}

@@ -1,0 +1,14 @@
+{
+ "slug": "makeup-artist-sasha-james",
+ "business": "Makeup Artist Sasha James",
+ "town": "Auckland",
+ "trade": "makeup_artist",
+ "phone": "021 121 1465",
+ "email": "sasha.james5@gmail.com",
+ "template": "makeup_artist:04-carded-modern",
+ "template_name": "Makeup artistry \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

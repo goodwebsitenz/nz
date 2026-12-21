@@ -1,0 +1,14 @@
+{
+ "slug": "cotty-plumbing",
+ "business": "Cotty Plumbing",
+ "town": "Hamilton",
+ "trade": "plumber",
+ "phone": "021 356 468",
+ "email": "cottyplumbing@hotmail.com",
+ "template": "plumbers-03",
+ "template_name": "Plumbers Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/plumbers/03-minimal-honest"
+}
