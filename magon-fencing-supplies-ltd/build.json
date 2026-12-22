@@ -1,0 +1,14 @@
+{
+ "slug": "magon-fencing-supplies-ltd",
+ "business": "Magon Fencing Supplies Ltd",
+ "town": "Wellington",
+ "trade": "fencing",
+ "phone": "",
+ "email": "magonfencing@outlook.com",
+ "template": "fencing:02-industrial-bold",
+ "template_name": "Fencing \u2014 02-industrial-bold",
+ "style": "Industrial Bold",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/02-industrial-bold"
+}

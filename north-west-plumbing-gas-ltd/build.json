@@ -1,0 +1,14 @@
+{
+ "slug": "north-west-plumbing-gas-ltd",
+ "business": "North West Plumbing & Gas Ltd",
+ "town": "Auckland",
+ "trade": "plumber",
+ "phone": "",
+ "email": "ben.northwestpg@gmail.com",
+ "template": "plumbers-03",
+ "template_name": "Plumbers Template 03 \u2014 Clean & minimal",
+ "style": "Clean & minimal",
+ "engine": "v2",
+ "live": false,
+ "source": "library/plumbers/03-minimal-honest"
+}

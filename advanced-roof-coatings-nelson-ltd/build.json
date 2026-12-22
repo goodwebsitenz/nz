@@ -1,0 +1,14 @@
+{
+ "slug": "advanced-roof-coatings-nelson-ltd",
+ "business": "Advanced Roof Coatings Nelson Ltd.",
+ "town": "Nelson",
+ "trade": "roof_painting",
+ "phone": "021 209 3313",
+ "email": "advancedroofcoatingsnelson@gmail.com",
+ "template": "roof_painting:04-carded-modern",
+ "template_name": "Roof painting \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

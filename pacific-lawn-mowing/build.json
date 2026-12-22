@@ -1,0 +1,14 @@
+{
+ "slug": "pacific-lawn-mowing",
+ "business": "Pacific Lawn Mowing",
+ "town": "Porirua",
+ "trade": "lawn_mowing",
+ "phone": "022 565 8040",
+ "email": "pacific.lawnmowing@gmail.com",
+ "template": "lawn_mowing:01-editorial-premium",
+ "template_name": "Lawn & garden \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

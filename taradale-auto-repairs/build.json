@@ -1,0 +1,14 @@
+{
+ "slug": "taradale-auto-repairs",
+ "business": "Taradale Auto Repairs",
+ "town": "Napier",
+ "trade": "mobile_mechanic",
+ "phone": "",
+ "email": "taradaleautorepairs@xtra.co.nz",
+ "template": "mobile_mechanic:04-carded-modern",
+ "template_name": "Mobile mechanic \u2014 04-carded-modern",
+ "style": "Carded Modern",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/04-carded-modern"
+}

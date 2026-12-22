@@ -1,0 +1,14 @@
+{
+ "slug": "angel-hound-tattoos",
+ "business": "Angel Hound Tattoos",
+ "town": "Auckland",
+ "trade": "tattoo_piercing",
+ "phone": "",
+ "email": "angelhoundtattoos@gmail.com",
+ "template": "tattoo_piercing:01-editorial-premium",
+ "template_name": "Tattoo & piercing \u2014 01-editorial-premium",
+ "style": "Editorial Premium",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/01-editorial-premium"
+}

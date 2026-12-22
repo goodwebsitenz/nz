@@ -1,0 +1,14 @@
+{
+ "slug": "mal-s-barber-shop",
+ "business": "Mal's Barber Shop",
+ "town": "Nelson",
+ "trade": "barber",
+ "phone": "021 294 1919",
+ "email": "mals.barber2@gmail.com",
+ "template": "barber:03-minimal-honest",
+ "template_name": "Barbering \u2014 03-minimal-honest",
+ "style": "Minimal Honest",
+ "engine": "v2",
+ "live": false,
+ "source": "universal/03-minimal-honest"
+}
